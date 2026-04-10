@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Onabet</title>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+body{
+    background:#14091f;
+    color:white;
+    padding-bottom:90px;
+}
+header{
+    background:#1a0d28;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:14px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#ff3355;
+}
+.top-right{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    flex-wrap:wrap;
+}
+.saldo{
+    background:#2b183a;
+    padding:8px 12px;
+    border-radius:10px;
+    color:#00ff99;
+    font-weight:bold;
+    font-size:14px;
+}
+.sacar{
+    background:linear-gradient(90deg,#00ff99,#00ccff);
+    border:none;
+    border-radius:10px;
+    padding:8px 12px;
+    font-weight:bold;
+    cursor:pointer;
+}
+.link-btn{
+    color:white;
+    font-size:13px;
+    text-decoration:none;
+}
+.banner{
+    margin:12px;
+    background:linear-gradient(90deg,#390d48,#5f145e);
+    border-radius:18px;
+    padding:30px 15px;
+    text-align:center;
+    font-size:26px;
+    font-weight:bold;
+}
+.categorias{
+    display:flex;
+    overflow-x:auto;
+    gap:10px;
+    padding:10px;
+}
+.categorias button{
+    background:#2a1838;
+    color:white;
+    border:none;
+    border-radius:20px;
+    padding:10px 16px;
+    white-space:nowrap;
+}
+.aviso{
+    margin:12px;
+    background:#1d1228;
+    border-radius:15px;
+    padding:15px;
+    font-size:18px;
+}
+.games{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:12px;
+    padding:12px;
+}
+.card{
+    background:#22112f;
+    border-radius:15px;
+    overflow:hidden;
+    position:relative;
+    cursor:pointer;
+}
+.card img{
+    width:100%;
+    height:120px;
+    object-fit:cover;
+}
+.card h3{
+    padding:8px;
+    font-size:16px;
+}
+.play-box{
+    display:none;
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.7);
+    justify-content:center;
+    align-items:center;
+}
+.play-btn{
+    background:#1e90ff;
+    border:none;
+    color:white;
+    padding:10px 24px;
+    border-radius:10px;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+}
+.bottom{
+    position:fixed;
+    bottom:0;
+    left:0;
+    width:100%;
+    background:#1a0d28;
+    display:flex;
+    justify-content:space-around;
+    padding:12px 0;
+    font-size:14px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">onabet</div>
+
+    <div class="top-right">
+        <div class="saldo">R$ 00,00</div>
+        <button class="sacar" onclick="sacar()">SACAR</button>
+        <a href="#" class="link-btn">ENTRAR</a>
+        <a href="#" class="link-btn">REGISTRE-SE</a>
+    </div>
+</header>
+
+<div class="banner">
+    PARTICIPE DAS MISSÕES
+</div>
+
+<div class="categorias">
+    <button>Crash</button>
+    <button>Principais jogos</button>
+    <button>Jackpot</button>
+    <button>Megaways</button>
+    <button>Ao vivo</button>
+</div>
+
+<div class="aviso">
+    🎉 Parabéns! 139160*** ganhou R$ 16,00
+</div>
+
+<div class="games">
+
+    <div class="card" onclick="showPlay(this)">
+        <img src="https://nexo-uploads-beta.s3.amazonaws.com/wp-content/uploads/images/2023/12/20221400/tigrinho_binary_342348.jpg">
+        <h3>Fortune Tiger</h3>
+        <div class="play-box"><button class="play-btn" onclick="jogar(event)">JOGAR</button></div>
+    </div>
+
+    <div class="card" onclick="showPlay(this)">
+        <img src="https://cdn.imp-multimedia.com/thumbnails/1bdaf03i6eg0og0wo4.png">
+        <h3>Fortune Rabbit</h3>
+        <div class="play-box"><button class="play-btn" onclick="jogar(event)">JOGAR</button></div>
+    </div>
+
+    <div class="card" onclick="showPlay(this)">
+        <img src="https://media.beto.com/photos/thumb/53100_fortune-dragon-pg-soft-game.webp?_1735307443">
+        <h3>Fortune Dragon</h3>
+        <div class="play-box"><button class="play-btn" onclick="jogar(event)">JOGAR</button></div>
+    </div>
+
+    <div class="card" onclick="showPlay(this)">
+        <img src="https://images.ctfassets.net/3h2k9ldv19d8/4e5wkUFPLpcv8OgyhAkeNi/daccd3b771816b83e8d1234e7cabba16/3.Square-.png?fm=webp&w=768&q=75">
+        <h3>Ninja Crash</h3>
+        <div class="play-box"><button class="play-btn" onclick="jogar(event)">JOGAR</button></div>
+    </div>
+
+    <div class="card" onclick="showPlay(this)">
+        <img src="https://mines-slot.top/wp-content/uploads/2025/08/i-14.webp">
+        <h3>Mines</h3>
+        <div class="play-box"><button class="play-btn" onclick="jogar(event)">JOGAR</button></div>
+    </div>
+
+    <div class="card" onclick="showPlay(this)">
+        <img src="https://static.kto.bet.br/lo/2025/05/21122822/JetX-2x-1-598x800.jpg">
+        <h3>JetX</h3>
+        <div class="play-box"><button class="play-btn" onclick="jogar(event)">JOGAR</button></div>
+    </div>
+
+    <div class="card" onclick="showPlay(this)">
+        <img src="https://www.portalaz.com.br/media/image_bank/2023/9/thumbs/sweet-bonanza.jpg.700x0_q95_crop.jpg">
+        <h3>Sweet Bonanza</h3>
+        <div class="play-box"><button class="play-btn" onclick="jogar(event)">JOGAR</button></div>
+    </div>
+
+    <div class="card" onclick="showPlay(this)">
+        <img src="https://play-lh.googleusercontent.com/cma6_T54ziYpLZisvqzQxnKlkuEzBAG61VXD0XrIxctnrYJuAMbKsR5QFs64ZoNfOsyf">
+        <h3>Gates of Olympus</h3>
+        <div class="play-box"><button class="play-btn" onclick="jogar(event)">JOGAR</button></div>
+    </div>
+
+    <div class="card" onclick="showPlay(this)">
+        <img src="https://mineisland-play.com/wp-content/uploads/2025/07/mine-island-logo.webp">
+        <h3>Mine Island</h3>
+        <div class="play-box"><button class="play-btn" onclick="jogar(event)">JOGAR</button></div>
+    </div>
+
+</div>
+
+<div class="bottom">
+    <div>CASSINO</div>
+    <div>AO VIVO</div>
+    <div>MISSÃO</div>
+    <div>ESPORTE</div>
+    <div>MENU</div>
+</div>
+
+<script>
+const linkRedirecionamento = "https://ryannutels5-ship-it.github.io/Bet-brsisl/";
+
+function showPlay(card){
+    let box = card.querySelector(".play-box");
+    box.style.display = "flex";
+}
+
+function jogar(event){
+    event.stopPropagation();
+    window.location.href = linkRedirecionamento;
+}
+
+function sacar(){
+    window.location.href = linkRedirecionamento;
+}
+</script>
+
+</body>
+  </html>
